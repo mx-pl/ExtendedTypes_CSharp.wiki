@@ -2,7 +2,7 @@
 
 #### Summary
 
-The extension method *Toggle()* negates the value of the instance without returning anything.
+The extension method `Toggle()` negates the value of the instance without returning anything.
 
 #### Example
 
@@ -16,7 +16,7 @@ myBool.Toggle();
 // Value of 'myBool' is 'false' now.
 ```
 
-#### Equivalent to:
+#### Equivalent to
 
 ```C#
 myBool != myBool;
