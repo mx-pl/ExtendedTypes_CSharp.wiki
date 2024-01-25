@@ -1,3 +1,5 @@
+--- 📦 Included since **v1.1.0** ---
+
 #### Summary
 
 The extension methods `IsNullOrEmpty()` and `IsNullOrWhiteSpace()` return a boolean value that indicates whether the value of the string instance is null / empty / only consisting of whitespace characters.
