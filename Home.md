@@ -1,11 +1,12 @@
-ExtendedTypes (C#)
-==================
-> A small C#/.NET library providing data type based utility methods—mainly for improved readability. Published as a [package on NuGet](https://www.nuget.org/packages/mx-pl.ExtendedTypes).
+## ExtendedTypes (C#) — Features
 
-## Feature Documentation
 ### Boolean
-* `Toggle()`
-* `Toggled()` & `Not()`
+
+This library provides a straightforward way to toggle (i.e. negate the value of) a boolean variable.
+
+* `Toggle()` _(negate instance, no return value)_ [[↗️|Toggle()]]
+* `Toggled()` _(return negated value, don't change instance)_ [[↗️|Toggled()]]
+  * → _Alias_: `Not()`
 
 ### String
 * `IsNullOrEmpty()` & `IsNotNullOrEmpty()`
