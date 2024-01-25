@@ -1,9 +1,9 @@
-[[Home]]
+[[Feature Overview|Home]]
 
 **Boolean**
 * [[Toggle()]]
 * [[Toggled()]]
 
 **String**
-* [[IsNullOrEmpty() and IsNullOrWhiteSpace()]]
-* [[IsNotNullOrEmpty() and IsNotNullOrWhiteSpace()]]
+* [[IsNullOrEmpty()|IsNullOrEmpty() and IsNullOrWhiteSpace()]]
+* [[IsNotNullOrEmpty()|IsNotNullOrEmpty() and IsNotNullOrWhiteSpace()]]
