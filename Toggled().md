@@ -4,6 +4,8 @@
 
 The extension method `Toggled()` returns the negated instance value without changing the variable itself.
 
+Since **v1.1.0** an alias for this method exists: `Not()`.
+
 #### Example
 
 ```C#
