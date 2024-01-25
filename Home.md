@@ -14,10 +14,10 @@ If one wants to check whether a string is null, empty or only consisting of whit
 
 This library, however, offers these build-in methods as extension methods:
 
-* `IsNullOrEmpty()` and `IsNullOrWhiteSpace()`
+* `IsNullOrEmpty()` and `IsNullOrWhiteSpace()` [[↗️|IsNullOrEmpty() and IsNullOrWhiteSpace()]]
 
 The newly provided methods mirror the behaviour of the pre-existing ones (in fact, internally, they just invoke them).
 
 Additionally, this library offers the negated versions of these methods:
 
-* `IsNotNullOrEmpty()` and `IsNotNullOrWhiteSpace()`
+* `IsNotNullOrEmpty()` and `IsNotNullOrWhiteSpace()` [[↗️|IsNotNullOrEmpty() and IsNotNullOrWhiteSpace()]]
