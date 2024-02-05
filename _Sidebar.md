@@ -4,6 +4,11 @@
 * [[Toggle()]]
 * [[Toggled()]]
 
-**String**
+**String—Empty Check**
 * [[IsNullOrEmpty()|IsNullOrEmpty() and IsNullOrWhiteSpace()]]
 * [[IsNotNullOrEmpty()|IsNotNullOrEmpty() and IsNotNullOrWhiteSpace()]]
+
+**String—Whitespace Removal**
+* [[SquashWhiteSpace()]]
+* [[Shrink()]]
+* [[Condense()]]
