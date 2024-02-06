@@ -4,7 +4,7 @@
 
 The extension method `Condense()` returns the string with all sequences of identical characters replaced with just one instance each.
 
-`🌳🌴🌴🌳🌳🌳` → `🌳🌴🌳`
+`🌳🌳🌴🌴👻👻☁️🌳🌳🌳` → `🌳🌴👻☁️🌳`
 
 ❗ Different types of whitespace (space, tab, etc.) are represented by distinct chars, and, therefore, are not considered identical.
 
