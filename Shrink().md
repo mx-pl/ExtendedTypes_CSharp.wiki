@@ -4,6 +4,8 @@
 
 The extension method `Shrink()` returns the string with all leading and trailing whitespace removed (i.e. trimmed) and all remaining sequences of whitespace characters replaced with a single space char.
 
+`👻🌴🌴👻☁️👻🌳🌳🌳☁️☁️` → `🌴🌴👻🌳🌳🌳`
+
 Optionally, an alternative replacement can be specified. In addition, the trimming can be disabled.
 
 The string variable this method is invoked on remains unchanged.
