@@ -31,5 +31,5 @@ var squashedString_ReplacementIsNull = myString.SquashWhiteSpace(null);
 #### Equivalent to
 
 ```C#
-var squashedString = Regex.Replace(myString, @"\s+", " ");
+var squashedString_Default = Regex.Replace(myString, @"\s+", " ");
 ```
