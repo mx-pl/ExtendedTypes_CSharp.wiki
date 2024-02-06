@@ -4,6 +4,8 @@
 
 The extension method `SquashWhiteSpace()` returns the string with all sequences of whitespace characters replaced with a single space char.
 
+`👻🌴🌴👻☁️👻🌳🌳🌳☁️☁️` → `👻🌴🌴👻🌳🌳🌳👻`
+
 Optionally, an alternative replacement can be specified.
 
 The string variable this method is invoked on remains unchanged.
