@@ -4,7 +4,7 @@
 * [[Toggle()]]
 * [[Toggled()]]
 
-**String—Null or Empty Checks**
+**String—Null Or Empty Checks**
 * [[IsNullOrEmpty()|IsNullOrEmpty() and IsNullOrWhiteSpace()]]
 * [[IsNotNullOrEmpty()|IsNotNullOrEmpty() and IsNotNullOrWhiteSpace()]]
 
